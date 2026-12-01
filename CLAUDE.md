@@ -1,6 +1,7 @@
 # Cost-Aware Model Router & Redis Semantic Cache Proxy
 
 > Role: AI Evaluation, Infrastructure & Reliability Engineer · Project 3
+> Build order: 25 of 40 · Status: not started
 
 ## Goal
 Build an OpenAI-compatible gateway that classifies query complexity, routing easy requests to small fast models, serving repeated semantic queries from Redis, and logging per-tenant token spend.
